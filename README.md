@@ -507,3 +507,7 @@ User decides to delete file
 ### English
 
 *For questions or suggestions, feedback is welcome!*
+
+## Download History
+
+[![Download History](https://skill-history.com/chart/cloudcode-hans/delete-recovery.svg)](https://skill-history.com/cloudcode-hans/delete-recovery)
